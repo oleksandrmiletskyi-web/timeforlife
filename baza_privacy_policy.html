@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Політика конфіденційності — БаЗа</title>
+  <meta name="description" content="Політика конфіденційності програми «БаЗа» для Windows: облік майстерень і складів. Без облікового запису, без інтернету, без збору даних — усе на вашому комп'ютері.">
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.7; color: #1e293b; background-color: #f8fafc; margin: 0; padding: 40px 20px; }
+    .container { max-width: 800px; margin: 0 auto; background: #ffffff; padding: 40px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05); }
+    h1 { color: #0f172a; margin-top: 0; }
+    h2 { color: #334155; border-bottom: 2px solid #e2e8f0; padding-bottom: 8px; margin-top: 32px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    code { background: #f1f5f9; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+    .badge { display: inline-block; background: #f59e0b; color: #000; font-weight: bold; padding: 4px 12px; border-radius: 9999px; font-size: 14px; margin-bottom: 16px; }
+    .short-version { background: #f0fdf4; border-left: 4px solid #22c55e; padding: 16px 20px; border-radius: 8px; margin: 16px 0; }
+    .nav-links { margin-bottom: 24px; padding-bottom: 16px; border-bottom: 1px solid #e2e8f0; font-size: 14px; }
+    .nav-links a { color: #2563eb; text-decoration: none; margin-right: 16px; font-weight: 500; }
+    .nav-links a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="badge">БаЗа — облік майстерень і складів</div>
+    <div class="nav-links">
+      <a href="#uk">Українською</a>
+      <a href="#en">English</a>
+    </div>
+
+    <section id="uk" lang="uk">
+    <h1>Політика конфіденційності програми «БаЗа»</h1>
+    <p><strong>Діє з:</strong> 6 грудня 2026 року</p>
+    <p>Ця політика стосується програми <strong>«БаЗа»</strong> для Windows (раніше «Долоня»), яку розповсюджує Microsoft Store, і пояснює, що програма робить з інформацією.</p>
+
+    <h2>Хто ми</h2>
+    <p>Програму розробляє й публікує <strong>Woder</strong> — псевдонім розробника <strong>Олександра Мілецького</strong>, фізичної особи («ми»), вул. Набережна, 11, смт Гусятин, 31606, Україна. Контакт — у розділі 9.</p>
+
+    <h2>1. Коротко</h2>
+    <div class="short-version">
+      <ul>
+        <li>У нас немає серверів. Програма не надсилає нам жодних даних.</li>
+        <li>Немає облікового запису й реєстрації.</li>
+        <li>Немає реклами, аналітики, звітів про збої й будь-яких засобів стеження.</li>
+        <li>Програма не з'єднується з інтернетом.</li>
+        <li>Усе, що ви вносите, зберігається лише на вашому комп'ютері в базі, зашифрованій вашим паролем.</li>
+      </ul>
+    </div>
+
+    <h2>2. Що зберігає програма на вашому комп'ютері</h2>
+    <p>Лише те, що вносите ви й ваші колеги: підрозділи; людей (ПІБ, позивний, телефон, роль, примітка, допуски до робіт, чергування); майно й місця, де воно лежить; операції руху майна; роботи; документи й прикріплені до них файли; журнал змін (хто й коли змінив запис).</p>
+    <p>Дані лежать у теці <code>%LOCALAPPDATA%\Dolonia</code> у базі, зашифрованій вашим паролем (SQLCipher, AES-256). Без пароля прочитати їх не можна. Ми пароля не знаємо й не можемо його відновити.</p>
+
+    <h2>3. Резервні копії</h2>
+    <p>Під час кожного закриття програма зберігає зашифровану копію бази в <code>%LOCALAPPDATA%\Dolonia\backups</code> (до 10 останніх). Копії в інші місця ви робите самі.</p>
+
+    <h2>4. Обмін між комп'ютерами</h2>
+    <p>Коли ви створюєте пакет обміну (файл <code>.baza</code>), він шифрується ключем вашої групи (AES-256-GCM). Як передати пакет (флешкою, поштою, месенджером), вирішуєте ви. Програма нічого не надсилає сама. Закриті картки робіт додатково шифруються ключами людей, яким їх видно.</p>
+
+    <h2>5. Файли</h2>
+    <p>Програма відкриває лише ті файли, які ви самі вибрали або перетягнули у вікно: документи, таблиці для завантаження, пакети обміну.</p>
+
+    <h2>6. Дані про людей, внесені в програму</h2>
+    <p>Дані про людей вносить і веде організація, що користується програмою, і вона відповідає за їх обробку. У програмі запис людини можна змінити або перенести в архів. Також можна відкликати доступ людини: тоді дані стираються на комп'ютерах, з яких вона працювала. Ми цих даних не отримуємо й не обробляємо.</p>
+
+    <h2>7. Видалення</h2>
+    <p>Якщо видалити програму, база й резервні копії лишаються в <code>%LOCALAPPDATA%\Dolonia</code>, щоб облік не пропав під час перевстановлення. Щоб стерти дані назовсім, видаліть цю теку.</p>
+
+    <h2>8. Діти</h2>
+    <p>Програма не призначена для дітей до 13 років, і ми свідомо не збираємо інформації про дітей. Програма взагалі не надсилає нам персональних даних.</p>
+
+    <h2>9. Контакт і зміни</h2>
+    <p>Питання про цю політику чи дані: Woder (Олександр Мілецький), <a href="mailto:visdap.app@gmail.com">visdap.app@gmail.com</a>, вул. Набережна, 11, смт Гусятин, 31606, Україна. Відомості про розробника: <a href="trader.html">trader.html</a>.</p>
+    <p>Якщо політика зміниться, нова редакція з'явиться на цій сторінці з новою датою.</p>
+    </section>
+
+    <section id="en" lang="en">
+    <h1>Privacy Policy — BaZa</h1>
+    <p><strong>Effective date:</strong> December 6, 2026</p>
+    <p>This policy applies to <strong>BaZa</strong> («БаЗа», formerly «Долоня»), a Windows app for workshop and warehouse records distributed through the Microsoft Store.</p>
+    <p><strong>Who we are.</strong> The app is developed and published by <strong>Woder</strong>, the developer name of <strong>Oleksandr Miletskyi</strong>, an individual developer, st. Naberezhna 11, Husiatyn 31606, Ukraine.</p>
+    <ul>
+      <li><strong>No data is collected by us.</strong> We have no servers. The app has no account, no ads, no analytics, no crash reporting and no tracking, and it does not connect to the internet.</li>
+      <li><strong>Local, encrypted storage.</strong> Everything you enter (units, people's names, callsigns, phone numbers, roles, notes, qualifications, duty schedules, items and where they are stored, item movements, work tasks, documents and attached files, and a change log) is stored only on your PC in <code>%LOCALAPPDATA%\Dolonia</code>, in a database encrypted with your password (SQLCipher, AES-256). We do not know your password and cannot recover it.</li>
+      <li><strong>Backups.</strong> On every close the app saves an encrypted backup to <code>%LOCALAPPDATA%\Dolonia\backups</code> (up to 10).</li>
+      <li><strong>Exchange between PCs.</strong> Exchange packages (<code>.baza</code> files) are encrypted with your group key (AES-256-GCM). You decide how to transfer them; the app never sends anything by itself.</li>
+      <li><strong>Files.</strong> The app opens only files you choose or drop into its window.</li>
+      <li><strong>People's data.</strong> Data about people is entered and managed by the organization using the app, which is responsible for it. Records can be edited or archived, and a person's access can be revoked, which wipes the data on the PCs that person used. We never receive this data.</li>
+      <li><strong>Uninstalling.</strong> The database and backups stay in <code>%LOCALAPPDATA%\Dolonia</code> after uninstalling, so your records survive a reinstall. Delete that folder to erase them permanently.</li>
+      <li><strong>Children.</strong> The app is not directed at children under 13 and sends no personal information to us.</li>
+      <li><strong>Contact.</strong> <a href="mailto:visdap.app@gmail.com">visdap.app@gmail.com</a>. Changes to this policy will be published on this page with a new date.</li>
+    </ul>
+    </section>
+  </div>
+</body>
+</html>
