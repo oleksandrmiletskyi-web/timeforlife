@@ -61,7 +61,7 @@
     <p>Програма відкриває лише ті файли, які ви самі вибрали або перетягнули у вікно: документи, таблиці для завантаження, пакети обміну.</p>
 
     <h2>6. Дані про людей, внесені в програму</h2>
-    <p>Дані про людей вносить і веде організація, що користується програмою, і вона відповідає за їх обробку. У програмі запис людини можна змінити або перенести в архів. Також можна відкликати доступ людини: тоді дані стираються на комп'ютерах, з яких вона працювала. Ми цих даних не отримуємо й не обробляємо.</p>
+    <p>Дані про людей вносить і веде організація, що користується програмою, і вона відповідає за їх обробку. У програмі запис людини можна змінити або перенести в архів. Також можна відкликати доступ людини: коли відомості про відкликання (з пакетом обміну) дійдуть до комп'ютера, з якого вона працювала, програма зітре там дані бази й резервні копії. Ми цих даних не отримуємо й не обробляємо.</p>
 
     <h2>7. Видалення</h2>
     <p>Якщо видалити програму, база й резервні копії лишаються в <code>%LOCALAPPDATA%\Dolonia</code>, щоб облік не пропав під час перевстановлення. Щоб стерти дані назовсім, видаліть цю теку.</p>
@@ -85,7 +85,7 @@
       <li><strong>Backups.</strong> On every close the app saves an encrypted backup to <code>%LOCALAPPDATA%\Dolonia\backups</code> (up to 10).</li>
       <li><strong>Exchange between PCs.</strong> Exchange packages (<code>.baza</code> files) are encrypted with your group key (AES-256-GCM). You decide how to transfer them; the app never sends anything by itself.</li>
       <li><strong>Files.</strong> The app opens only files you choose or drop into its window.</li>
-      <li><strong>People's data.</strong> Data about people is entered and managed by the organization using the app, which is responsible for it. Records can be edited or archived, and a person's access can be revoked, which wipes the data on the PCs that person used. We never receive this data.</li>
+      <li><strong>People's data.</strong> Data about people is entered and managed by the organization using the app, which is responsible for it. Records can be edited or archived, and a person's access can be revoked: when an exchange package with the revocation reaches a PC that person used, the app wipes the database there and its backups. We never receive this data.</li>
       <li><strong>Uninstalling.</strong> The database and backups stay in <code>%LOCALAPPDATA%\Dolonia</code> after uninstalling, so your records survive a reinstall. Delete that folder to erase them permanently.</li>
       <li><strong>Children.</strong> The app is not directed at children under 13 and sends no personal information to us.</li>
       <li><strong>Contact.</strong> <a href="mailto:visdap.app@gmail.com">visdap.app@gmail.com</a>. Changes to this policy will be published on this page with a new date.</li>
